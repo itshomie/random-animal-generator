@@ -1,0 +1,12 @@
+# Cloudflare Pages Redirects
+
+# Redirect blog index.html to clean URL
+/pages/blog/index.html /pages/blog/ 301
+
+# Handle common 404s
+/blog /pages/blog/ 301
+/privacy /pages/privacy.html 301
+/terms /pages/terms.html 301
+
+# Ensure sitemap is accessible at standard location
+/sitemap /sitemap.xml 301

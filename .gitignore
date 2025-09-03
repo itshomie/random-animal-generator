@@ -53,3 +53,5 @@ venv/
 *.temp
 .tmp/
 .temp/
+CLAUDE.md
+DEVELOPMENT_LOG.md
